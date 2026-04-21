@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gao Xingjian</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<canvas id="particleCanvas"></canvas>
+<body>
+    <div class="ink-overlay"></div> 
+    
+    <canvas id="particleCanvas"></canvas> 
+    
+    <nav>...</nav>
+    <main>...</main>
+</body>
+
+<nav>
+    <div class="nav-links">
+        <a href="#" class="active">Home</a>
+        <a href="#profile">Profile</a>
+        <a href="#artwork">Artwork</a>
+        <a href="#exhibition">Exhibition</a>
+        <a href="#award">Award</a>
+    </div>
+    <div class="nav-right"></div>
+</nav>
+
+<section class="hero" id="hero" style="background-image: url('https://www.alisan.com.hk/files/record/artist/14/Hope.jpg');">
+    <div class="hero-content">
+        <h1 class="first-name">Gao</h1>
+        <div class="hero-middle">
+            <p class="quote">"Humans can only understand the world through their own perceptions."</p>
+            <div class="scroll-down">↓</div>
+        </div>
+        <h1 class="last-name">Xingjian</h1>
+    </div>
+</section>
+
+<div class="section-divider"></div>
+
+<section class="page" id="profile">
+    <h2 class="page-title">Profile</h2>
+    <div class="profile">
+        <img src="https://simonapolvani.art/wp-content/uploads/2012/02/gao_xingjian_071b.jpg" alt="Gao Xingjian">
+        <div class="profile-text">
+            <h2>Gao Xingjian</h2>
+            <p>Gao Xingjian is a Chinese émigré novelist, playwright, critic, painter, stage director, and translator. He was awarded the 2000 Nobel Prize in Literature, the first Chinese-language writer to receive this honor.</p>
+            <br>
+            <p>His works explore themes of individual existence, spiritual freedom, existential solitude, and the relationship between self and society. He is also renowned for his ink wash paintings, which carry a strong Zen aesthetic and inner spiritual expression.</p>
+        </div>
+    </div>
+</section>
+
+<div class="section-divider"></div>
+
+<section class="page" id="artwork">
+    <h2 class="page-title">Artwork</h2>
+    <div class="art-carousel">
+        <button class="carousel-arrow carousel-prev" onclick="prevSlide()">‹</button>
+        <div class="art-track" id="artTrack">
+            <div class="art-item" onclick="openArtModal(0)">
+                <img src="https://i.pinimg.com/736x/cf/f0/6f/cff06f416146ca2e466c7e8b01ca6072.jpg" alt="">
+            </div>
+            <div class="art-item" onclick="openArtModal(1)">
+                <img src="https://www.alisan.com.hk/files/record/artist/14/La%20Sublimation.jpg" alt="">
+            </div>
+            <div class="art-item" onclick="openArtModal(2)">
+                <img src="https://www.alisan.com.hk/files/record/artist/14/Brightness.jpg" alt="">
+            </div>
+            <div class="art-item" onclick="openArtModal(3)">
+                <img src="https://d3d9mb8xdsbq52.cloudfront.net/s3/250905/120338veo.jpg" alt="">
+            </div>
+            <div class="art-item" onclick="openArtModal(4)">
+                <img src="https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2238/usr/images/artworks/main_image_override/10281/miss-1995-ink-on-paper-240x119cm.jpg" alt="">
+            </div>
+            <div class="art-item" onclick="openArtModal(5)">
+                <img src="https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2238/usr/images/artworks/main_image_override/12524/9-10-_the_lapse_of_memory_2008_100x100cm.jpg" alt="">
+            </div>
+            <div class="art-item" onclick="openArtModal(6)">
+                <img src="https://d2onjhd726mt7c.cloudfront.net/images/auction/AF000031/7968/L800/2038.jpg" alt="">
+            </div>
+        </div>
+        <button class="carousel-arrow carousel-next" onclick="nextSlide()">›</button>
+    </div>
+</section>
+
+<div class="section-divider"></div>
+
+<section class="page exhibition" id="exhibition">
+    <h2 class="page-title">Exhibition</h2>
+    <div class="ex-list">
+        <div class="ex-card" onclick="openExModal(0)">
+            <img src="https://ni.yam.com/20210125/6e0d5b38-9212-442a-be10-44d66dd6c62f.jpg" alt="">
+            <h3>Asia Art Center</h3>
+            <p>2022 · Beijing</p>
+        </div>
+        <div class="ex-card" onclick="openExModal(1)">
+            <img src="https://www.trensse.com/wp-content/uploads/2022/12/5R6A0119.jpg" alt="">
+            <h3>Vision Intérieure</h3>
+            <p>2018 · Paris</p>
+        </div>
+        <div class="ex-card" onclick="openExModal(2)">
+            <img src="https://galeriasenda.com/wp-content/uploads/2015/10/Gao-Xingjian-7.jpg" alt="">
+            <h3>Royal Museums of Fine Arts</h3>
+            <p>2022 · Belgium</p>
+        </div>
+    </div>
+</section>
+
+<div class="section-divider"></div>
+
+<section class="page award" id="award">
+    <h2 class="page-title">Awards</h2>
+    <div class="award-item">
+        <h3>Nobel Prize in Literature</h3>
+        <p>2000 | Nobel Foundation, Sweden</p>
+    </div>
+    <div class="award-item">
+        <h3>Knight of the Order of Arts and Letters</h3>
+        <p>1992 | Ministry of Culture, France</p>
+    </div>
+    <div class="award-item">
+        <h3>Chevalier de la Légion d’Honneur</h3>
+        <p>2000 | France</p>
+    </div>
+</section>
+
+<div class="modal-overlay" id="artModal">
+    <div class="modal-box">
+        <span class="modal-close" onclick="closeArtModal()">&times;</span>
+        <img class="modal-img" id="modalArtImg">
+        <div class="modal-info" id="modalArtInfo"></div>
+    </div>
+</div>
+
+<div class="modal-overlay" id="exModal">
+    <div class="modal-box">
+        <span class="modal-close" onclick="closeExModal()">&times;</span>
+        <img class="modal-img" id="modalExImg">
+        <div class="modal-info" id="modalExInfo"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
